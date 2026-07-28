@@ -1,0 +1,3 @@
+[MemoryAccessCounter] update_value: loads=6, stores=3
+[MemoryAccessCounter] main: loads=0, stores=2
+[MemoryAccessCounter] module total: loads=6, stores=5
